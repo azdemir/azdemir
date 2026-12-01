@@ -51,20 +51,6 @@
 | [Mimic](https://github.com/azdemir/mimic-landing) | TypeScript · Playwright | Self-healing test recorder — record one manual QA pass, get a runnable Playwright spec with a 4-signal healing engine (heals ≥ 0.80, fails loudly below). |
 | [Echoes](https://github.com/azdemir/echoes-mvp) | Next.js · LLM API | Future-self simulation — state a decision, hold real in-character chats with your +5/+15/+30-year selves, get a closing synthesis. |
 
----
-
-### 🤝 Open source contributions
-
-Recent pull requests to tools I use daily — open for maintainer review:
-
-| PR | Project | Fix |
-|---|---|---|
-| [#3487](https://github.com/selenide/selenide/pull/3487) | Selenide | Stop creating downloads folder eagerly at startup |
-| [#1625](https://github.com/h3js/h3/pull/1625) | h3 | Return 412 (not 304) for `If-None-Match` on non-GET/HEAD |
-| [#526](https://github.com/mskelton/eslint-plugin-playwright/pull/526) | eslint-plugin-playwright | Don't autofix `prefer-to-have-count` when the variable is read elsewhere |
-| [#525](https://github.com/mskelton/eslint-plugin-playwright/pull/525) | eslint-plugin-playwright | Flag interpolated template-literal locators again |
-| [#320](https://github.com/healenium/healenium-web/pull/320) | Healenium | Send a body with `initReport`; skip TestNG frames |
-| [#5782](https://github.com/codeceptjs/CodeceptJS/pull/5782) | CodeceptJS | Map TS step line/column back to `.ts` source via inline sourcemaps |
 | [#16330](https://github.com/webdriverio/webdriverio/pull/16330) | WebdriverIO | Exact-match `id`/`attr` in text selectors (fix adopted by maintainer) |
 | [#319](https://github.com/healenium/healenium-web/pull/319) | Healenium | Restore wait flags on nested `SelfHealingDriverWait` exits |
 
