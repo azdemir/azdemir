@@ -33,20 +33,5 @@
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
 </p>
-
----
-
-### 📊 Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=azdemir&theme=tokyonight&hide_border=true" alt="Contribution streak" height="170" />
-</p>
-
-### 🚀 Featured builds
-
-| Project | Stack | What it does |
-|---|---|---|
-| [Wavva](https://github.com/azdemir/wavva) | Next.js · PostgreSQL · Stripe · Twilio | **Flagship.** AI front office for service businesses — AI call answering, smart scheduling, automated follow-ups, tiered SaaS billing. |
-| [Wavva Lens](https://github.com/azdemir/wavva2) | Next.js · SAM 3.1 · Vercel | photo-to-quote-and-booking for cleaning businesses; vision segmentation + owner rule engine + booking flow. |
 | [Mimic](https://github.com/azdemir/mimic-landing) | TypeScript · Playwright | Self-healing test recorder — record one manual QA pass, get a runnable Playwright spec with a 4-signal healing engine (heals ≥ 0.80, fails loudly below). |
 | [Echoes](https://github.com/azdemir/echoes-mvp) | Next.js · LLM API | Future-self simulation — state a decision, hold real in-character chats with your +5/+15/+30-year selves, get a closing synthesis. |
