@@ -50,8 +50,3 @@
 | [Wavva Lens](https://github.com/azdemir/wavva2) | Next.js · SAM 3.1 · Vercel | photo-to-quote-and-booking for cleaning businesses; vision segmentation + owner rule engine + booking flow. |
 | [Mimic](https://github.com/azdemir/mimic-landing) | TypeScript · Playwright | Self-healing test recorder — record one manual QA pass, get a runnable Playwright spec with a 4-signal healing engine (heals ≥ 0.80, fails loudly below). |
 | [Echoes](https://github.com/azdemir/echoes-mvp) | Next.js · LLM API | Future-self simulation — state a decision, hold real in-character chats with your +5/+15/+30-year selves, get a closing synthesis. |
-
-| [#16330](https://github.com/webdriverio/webdriverio/pull/16330) | WebdriverIO | Exact-match `id`/`attr` in text selectors (fix adopted by maintainer) |
-| [#319](https://github.com/healenium/healenium-web/pull/319) | Healenium | Restore wait flags on nested `SelfHealingDriverWait` exits |
-
----
