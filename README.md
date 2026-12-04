@@ -22,7 +22,7 @@
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,swift,react,nextjs,tailwind,nodejs,postgres,vercel,git,githubactions&theme=dark" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,swift,react,nextjs,tailwind,nodejs,postgres,vercel,git,githubactions&theme=dark" alt="skills" />
 </p>
 
 <p align="center">
